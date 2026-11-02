@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.48.0](https://github.com/openai/openai-node/compare/v7.47.0...v7.48.0) (2026-11-02)
+
+
+### Features
+
+* **responses:** retain sparse WebSocket output facts ([#3088](https://github.com/openai/openai-node/issues/3088)) ([aab2045](https://github.com/openai/openai-node/commit/aab204589e6a512883aa4d1e63dcfafbb4490f62))
+
 ## [7.47.0](https://github.com/openai/openai-node/compare/v7.46.0...v7.47.0) (2026-10-31)
 
 
